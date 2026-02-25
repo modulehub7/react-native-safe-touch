@@ -18,8 +18,23 @@
     "pressable",
     "touchable"
   ],
-  "author": "",
+  "author": {
+    "name": "Manoj and Raswanth",
+    "url": "https://github.com/modulehub7/react-native-safe-touch"
+  },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/modulehub7/react-native-safe-touch.git"
+  },
+  "homepage": "https://github.com/modulehub7/react-native-safe-touch#readme",
+  "bugs": {
+    "url": "https://github.com/modulehub7/react-native-safe-touch/issues"
+  },
+  "contributors": [
+    "Manoj",
+    "Raswanth"
+  ],
   "peerDependencies": {
     "react": ">=16.8.0",
     "react-native": ">=0.60.0"
